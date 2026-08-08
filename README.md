@@ -168,7 +168,7 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=R599-afk&show_icons=true&theme=dark&count_private=true&hide_border=true&title_color=a855f7&icon_color=a855f7" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=R599-afk&theme=dark&hide_border=true&include_all_commits=true&background=0F172A&border=7C3AED&stroke=A855F7&ring=8B5CF6&fire=A855F7" alt="GitHub Streak" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=R599-afk&theme=dark&hide_border=true&type=commits&include_all_commits=true&background=0F172A&border=7C3AED&stroke=A855F7&ring=8B5CF6&fire=A855F7" alt="GitHub Streak" />
 </p>
 
 <p align="center">
