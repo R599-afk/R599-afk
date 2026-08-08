@@ -167,13 +167,16 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
 <div align="center">
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=R599-afk&show_icons=true&theme=dark&count_private=true&hide_border=true&title_color=a855f7&icon_color=a855f7" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=R599-afk&theme=dark&hide_border=true&type=commits&include_all_commits=true&background=0F172A&border=7C3AED&stroke=A855F7&ring=8B5CF6&fire=A855F7" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/Total_Contributions-1%2C266%2B_This_Year-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions" />
+  <img src="https://img.shields.io/badge/Active_Commits-1%2C214%2B_Pushed-7c3aed?style=for-the-badge&logo=git&logoColor=white" alt="Active Commits" />
+  <img src="https://img.shields.io/badge/Repositories-44_Projects-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 </p>
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R599-afk&layout=compact&theme=dark&hide_border=true&title_color=a855f7" alt="Top Languages" />
-</p>
+<br />
+
+<a href="https://github.com/R599-afk">
+  <img src="https://github-profile-trophy.vercel.app/?username=R599-afk&theme=violet&no-frame=true&column=6&margin-w=15" alt="GitHub Trophies" />
+</a>
 
 </div>
 
