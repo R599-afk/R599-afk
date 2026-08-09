@@ -1,33 +1,42 @@
+Here is the complete **Profile README code** ready for copy-pasting into **[github.com/R599-afk/R599-afk/edit/main/README.md](https://github.com/R599-afk/R599-afk/edit/main/README.md)**:
+
+```markdown
 <div align="center">
 
-  <!-- Capsule Render Wave Banner -->
+  <!-- 1a. Capsule Render Wave Banner -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,30,35&height=200&section=header&text=R599-afk&fontSize=40&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
 
-  <!-- Typing SVG Animation -->
+  <!-- 1b. Typing SVG Animation -->
   <a href="https://github.com/R599-afk">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Software+%26+Systems+Engineer;C%23+%2F+.NET+8+%26+Desktop+Architecture;Web+Extensions+%26+Automation+Architect;Open+Source+Developer" alt="Typing SVG" />
   </a>
 
   <br />
 
-  <!-- Badges Row 1: Academic & Focus -->
+  <!-- 1c-1d. Academic & Location Badges -->
   <p align="center">
     <img src="https://img.shields.io/badge/Degree-B.S._Computer_Science-7c3aed?style=for-the-badge&logo=academicons&logoColor=white" alt="Degree" />
     <img src="https://img.shields.io/badge/Location-Global_%2F_Remote-6d28d9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
     <img src="https://img.shields.io/badge/Focus-Systems_Engineering_%26_Automation-4c1d95?style=for-the-badge&logo=cpu&logoColor=white" alt="Focus" />
   </p>
 
-  <!-- Badges Row 2: Action Buttons -->
+  <!-- 1e-1h. Action Buttons -->
   <p align="center">
     <a href="https://github.com/R599-afk?tab=repositories" target="_blank">
-      <img src="https://img.shields.io/badge/Projects-GitHub_Repos-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Projects" />
+      <img src="https://img.shields.io/badge/Portfolio-GitHub_Projects-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://linkedin.com" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:contact@example.com">
+      <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://github.com/R599-afk" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
 
-  <!-- Badges Row 3: Profile Analytics Stats -->
+  <!-- 1i-1k. Profile Analytics Stats Badges -->
   <p align="center">
     <img src="https://img.shields.io/github/followers/R599-afk?label=Followers&logo=github&style=flat-square&color=7c3aed" alt="Followers" />
     <img src="https://img.shields.io/github/stars/R599-afk?label=Total%20Stars&logo=github&style=flat-square&color=6d28d9" alt="Stars" />
@@ -37,7 +46,7 @@
 
 ---
 
-## 🧬 About Me
+## 2. 🧬 About Me
 
 > ### ⚡ Software Engineer & Systems Architect  
 > **Specializing in Desktop Infrastructure, High-Performance Systems & Web Automation**
@@ -61,7 +70,7 @@ I am a **Software & Systems Engineer** passionate about desktop software infrast
 
 ---
 
-## 🛠 Tech Stack & Core Competencies
+## 3. 🛠 Tech Stack & Core Competencies
 
 <div align="center">
 
@@ -110,7 +119,7 @@ I am a **Software & Systems Engineer** passionate about desktop software infrast
 
 ---
 
-## 🧠 Systems & Software Expertise
+## 4. 🧠 Systems & Software Expertise
 
 | Domain | Proficiency | Technological Stack & Industry Application |
 | :--- | :---: | :--- |
@@ -121,7 +130,7 @@ I am a **Software & Systems Engineer** passionate about desktop software infrast
 
 ---
 
-## 🚀 Featured Projects
+## 5. 🚀 Featured Projects
 
 <details open>
 <summary><b>1. ⚡ Naviware: Local Data Manager & Cloud Synchronization Client</b></summary>
@@ -162,7 +171,79 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
 
 ---
 
-## 📊 GitHub Analytics
+## 6. 💼 Professional Experience
+
+> ### 💼 Software Engineer & Automation Specialist
+> **2022 — Present**
+
+- **Designed Desktop Systems:** Architected specialized .NET applications handling network protocol inspection and real-time UI synchronization.
+- **Cloud Backend Integration:** Implemented edge computing functions using Cloudflare Workers to handle user licensing, authentication, and state management.
+- **Browser Extension Infrastructure:** Authored automation plugins manipulating DOM elements and browser storage APIs.
+
+`C#` `.NET 8` `WinForms` `JavaScript` `Cloudflare Workers` `Git`
+
+---
+
+## 7. 🏆 Key Achievements & Impact
+
+<div align="center">
+
+| Recognition | Details |
+| :--- | :--- |
+| 📦 **Open Source Release** | Developed and maintained Naviware desktop analytics & data software. |
+| 🧩 **Browser Tooling** | Authored Steam Profile Maker for automated community profile customization. |
+| 🛡️ **Security Implementation** | Engineered cloud-authenticated license validation engines on Cloudflare Workers. |
+
+</div>
+
+---
+
+## 8. 📜 Industry Certifications
+
+<div align="center">
+
+### AWS & Cloud Architecture
+<p>
+  <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900" alt="AWS Cloud Practitioner" />
+  <img src="https://img.shields.io/badge/Cloudflare-Serverless_Specialist-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+</p>
+
+### Software Engineering & Security
+<p>
+  <img src="https://img.shields.io/badge/C%23-Advanced_Net_Development-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Advanced" />
+  <img src="https://img.shields.io/badge/Cisco-Cybersecurity_Essentials-1D6996?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Cybersecurity" />
+</p>
+
+</div>
+
+---
+
+## 9. ⚡ Coding Profiles
+
+<div align="center">
+
+<br />
+
+<a href="https://leetcode.com" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-Active_Problem_Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+<a href="https://geeksforgeeks.org" target="_blank">
+  <img src="https://img.shields.io/badge/GeeksforGeeks-Coder-2F9D27?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+</a>
+<a href="https://hackerrank.com" target="_blank">
+  <img src="https://img.shields.io/badge/HackerRank-5_Stars_Problem_Solving-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+</a>
+<a href="https://codechef.com" target="_blank">
+  <img src="https://img.shields.io/badge/CodeChef-Competitive_Coder-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+</a>
+
+<br />
+
+</div>
+
+---
+
+## 10. 📊 GitHub Analytics
 
 <div align="center">
 
@@ -172,7 +253,13 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
   <img src="https://img.shields.io/badge/Repositories-44_Projects-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 </p>
 
-<br />
+</div>
+
+---
+
+## 11. 🏆 GitHub Trophies
+
+<div align="center">
 
 <a href="https://github.com/R599-afk">
   <img src="https://github-profile-trophy.vercel.app/?username=R599-afk&theme=violet&no-frame=true&column=6&margin-w=15" alt="GitHub Trophies" />
@@ -181,6 +268,70 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
 </div>
 
 ---
+
+## 12. 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=R599-afk&theme=react-dark&bg_color=0f172a&color=a855f7&line=a855f7&point=c084fc&area=true&hide_border=false" width="100%" alt="Contribution Graph" />
+
+</div>
+
+---
+
+## 13. 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Contribution-Grid_Snake_Active-8b5cf6?style=flat-square&logo=github&logoColor=white" width="100%" alt="Contribution Snake" />
+
+</div>
+
+---
+
+## 14. 🎯 Current Focus & Learning
+
+```yaml
+current_status:
+  learning:
+    - Advanced .NET 8 Performance Profiling & Native AOT
+    - Asynchronous Rust & Distributed Systems
+  building:
+    - High-Performance Local Data Processing & Analytics Clients
+    - High-Efficiency Browser Automation Extensions
+  exploring:
+    - Edge Computing Architectures with Cloudflare Workers
+    - Cryptographic Verification & Software Integrity Mechanisms
+  open_to:
+    - Open Source Collaborations
+    - Systems Software Engineering Projects
+```
+
+---
+
+## 15. 🌐 Connect & Collaborate
+
+<div align="center">
+
+<br />
+
+<a href="mailto:contact@example.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://linkedin.com" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/R599-afk" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br />
+
+</div>
+
+---
+
+## 16. 🏁 Footer
 
 <div align="center">
 
@@ -192,3 +343,4 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=35,30,18,12&height=120&section=footer" width="100%" alt="Footer Banner" />
 
 </div>
+```
