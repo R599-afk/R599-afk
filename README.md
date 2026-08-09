@@ -1,6 +1,3 @@
-Here is the complete **Profile README code** ready for copy-pasting into **[github.com/R599-afk/R599-afk/edit/main/README.md](https://github.com/R599-afk/R599-afk/edit/main/README.md)**:
-
-```markdown
 <div align="center">
 
   <!-- 1a. Capsule Render Wave Banner -->
@@ -305,42 +302,3 @@ current_status:
   open_to:
     - Open Source Collaborations
     - Systems Software Engineering Projects
-```
-
----
-
-## 15. 🌐 Connect & Collaborate
-
-<div align="center">
-
-<br />
-
-<a href="mailto:contact@example.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://linkedin.com" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/R599-afk" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<br />
-
-</div>
-
----
-
-## 16. 🏁 Footer
-
-<div align="center">
-
-> *"Simplicity is prerequisite for reliability, performance is non-negotiable, and scale is an architectural choice."*
-
-<br />
-
-<!-- Capsule Render Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=35,30,18,12&height=120&section=footer" width="100%" alt="Footer Banner" />
-
-</div>
-```
