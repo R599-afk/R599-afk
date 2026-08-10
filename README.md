@@ -254,12 +254,12 @@ A feature-rich Google Chrome Extension designed to automate custom Steam Artwork
 
 ---
 
-## 11. 🏆 GitHub Trophies
+## 11. 📡 Naviware Telemetry & Active User Analytics
 
 <div align="center">
 
-<a href="https://github.com/R599-afk">
-  <img src="https://github-profile-trophy.vercel.app/?username=R599-afk&theme=violet&no-frame=true&column=6&margin-w=15" alt="GitHub Trophies" />
+<a href="https://github.com/R599-afk/naviware-insights">
+  <img src="https://raw.githubusercontent.com/R599-afk/naviware-insights/main/assets/user_growth_chart.svg" width="100%" alt="Naviware Active User Analytics" />
 </a>
 
 </div>
